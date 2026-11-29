@@ -1,8 +1,8 @@
 # Consultas SQL para Diagnóstico de ERP
 
-> **Status:** ✅ Concluído - 20 consultas com testes automatizados, documentação e CI configurado.
+> **Demonstração:** ![Demonstração dos testes e consultas](docs/img/demo.gif)
 
-![Demonstração](docs/img/demo.gif)
+> **Status: concluído.** 20 consultas T-SQL, 14 testes automatizados e CI. Banco com 12 erros plantados. SQL Server 2022 via Docker — o Pablo roda o `docker compose up` localmente.
 
 Um banco fictício de ERP com 12 erros plantados e 20 consultas T-SQL documentadas que os encontram: nota com total diferente da soma dos itens, numeração com buracos, título duplicado, estoque negativo, cadastro repetido e outros.
 
@@ -78,21 +78,29 @@ Qualquer divergência ou erro de sintaxe: abra uma issue com o nome do arquivo e
 
 ## Telas
 
-### Execução dos testes
+### Execução dos Testes Automatizados
 
-![Tests passing](docs/img/tests-pass.png)
+Os 14 testes Node.js validam a geração determinística de dados, a presença dos 12 erros plantados e a correspondência entre consultas SQL e documentos.
 
-### Terminal de saída
+![Execução dos Testes](docs/img/tests-pass.png)
 
-![Terminal output](docs/img/terminal.png)
+### Terminal — Saída dos Testes
 
-### Tela completa
+Execução do `node --test` mostrando todas as 14 verificações passando (fiscal, financeiro, estoque, cadastro, estrutura, determinismo, gabarito).
 
-![Full terminal](docs/img/terminal-full.png)
+![Terminal - Saída](docs/img/terminal.png)
 
-### Mobile view
+### Terminal Completo
 
-![Mobile view](docs/img/terminal-mobile.png)
+Visão completa do terminal com o prompt, comando e resumo final (14 passed, 0 failed, ~305ms).
+
+![Terminal Completo](docs/img/terminal-full.png)
+
+### Visualização Mobile
+
+O terminal responsivo adaptado para largura mobile (390px), mantendo legibilidade dos testes.
+
+![Mobile View](docs/img/terminal-mobile.png)
 
 ## Onde a IA entrou
 
